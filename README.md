@@ -20,7 +20,7 @@ Transformo datos en información para apoyar la toma de decisiones, optimizar pr
 
 Soy **Administradora de Empresas** con más de **20 años de experiencia** en operaciones comerciales, servicio al cliente, coordinación administrativa, gestión de indicadores y mejora de procesos.
 
-Actualmente estoy fortaleciendo mi perfil en **Data Analytics** y **Quality Assurance**, combinando mi experiencia en procesos de negocio con herramientas de análisis de datos, automatización y pruebas funcionales.
+Soy **Data Analytics** y **Quality Assurance**, combinando mi experiencia en procesos de negocio con herramientas de análisis de datos, automatización y pruebas funcionales.
 
 Me apasiona comprender cómo funcionan los procesos, identificar oportunidades de mejora y convertir los datos en información útil para apoyar la toma de decisiones.
 
